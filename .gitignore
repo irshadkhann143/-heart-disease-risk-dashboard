@@ -1,0 +1,23 @@
+
+# Virtual environment
+venv/
+.venv/
+myenv/
+env/
+
+# Secrets and local configuration
+.env
+
+# Database files (may contain real user records)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
